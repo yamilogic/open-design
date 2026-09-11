@@ -34,6 +34,8 @@ from lib.github import (
 from lib.r2 import R2Client, R2Credentials, R2Error, R2PreconditionFailed, self_check as r2_self_check
 
 
+import utils.transport
+import utils.session
 PROTOCOL = "nexu-workload-result-v1"
 CONTROL_SUITE = "convergence-control"
 DIGEST_RE = re.compile(r"^[0-9a-f]{64}$")
